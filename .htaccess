@@ -1,0 +1,11 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Raise PHP upload limits for game ZIP uploads (up to 200 MB).
+# Only applies when PHP runs as an Apache module (XAMPP's default).
+# On other setups this block is ignored — raise the limits in php.ini instead
+# (Admin → System Check shows the current values and the exact fix).
+<IfModule php_module>
+    php_value upload_max_filesize 220M
+    php_value post_max_size 230M
+</IfModule>
